@@ -3,56 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mi primera página web desplegada en GitHub Pages">
-    <title>Mi Portafolio | Inicio</title>
+    <title>Snake | Juego Web</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <span class="logo">MiSitio</span>
-            <ul>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+    <main class="container">
+        <h1>Snake</h1>
+        
+        <div class="scoreboard">
+            <div>Puntos: <span id="score">0</span></div>
+            <div>Récord: <span id="high-score">0</span></div>
+        </div>
 
-    <main>
-        <section class="hero">
-            <h1>Hola, soy Jesús</h1>
-            <p>Estudiante de ingeniería informática construyendo proyectos en la web.</p>
-            <a href="#proyectos" class="btn">Ver proyectos</a>
-        </section>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
 
-        <section id="sobre-mi" class="card">
-            <h2>Sobre mí</h2>
-            <p>Esta es mi página estática alojada gratis en GitHub Pages. Aquí comparto mis avances, prácticas de clase y experimentos con HTML, CSS y programación.</p>
-        </section>
+        <div class="controls-info">
+            Usa las flechas o <strong>W A S D</strong> para moverte.
+        </div>
 
-        <section id="proyectos" class="card">
-            <h2>Proyectos</h2>
-            <div class="grid">
-                <article class="proyecto">
-                    <h3>Proyecto 1</h3>
-                    <p>Breve descripción de lo que hace este proyecto y qué tecnologías usa.</p>
-                </article>
-                <article class="proyecto">
-                    <h3>Proyecto 2</h3>
-                    <p>Breve descripción de tu segundo proyecto o práctica de programación.</p>
-                </article>
+        <div class="mobile-controls">
+            <button data-dir="UP">▲</button>
+            <div class="middle-row">
+                <button data-dir="LEFT">◀</button>
+                <button data-dir="DOWN">▼</button>
+                <button data-dir="RIGHT">▶</button>
             </div>
-        </section>
+        </div>
 
-        <section id="contacto" class="card">
-            <h2>Contacto</h2>
-            <p>Puedes encontrar mi código en <a href="https://github.com/" target="_blank">GitHub</a>.</p>
-        </section>
+        <button id="restartBtn" class="btn">Reiniciar</button>
     </main>
 
-    <footer>
-        <p>© 2026 Jesús Sifontes. Desplegado con GitHub Pages.</p>
-    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
